@@ -2,8 +2,6 @@ import * as vscode from 'vscode'
 import * as path from 'path'
 import * as fs from 'fs'
 import * as tar from 'tar'
-import * as stream from 'stream'
-import { finished } from 'stream/promises'
 import { CLI_VERSION } from '../../constants'
 import { showDebugOutput } from '../../utils/showDebugOutput'
 import {
@@ -59,15 +57,15 @@ async function downloadCli() {
 
   showDebugOutput('Attempting to download DevCycle CLI...')
 
-  const writeStream = tar.x({ cwd: OUTPUT_DIR })
   const response = await fetch(sourceUrl, {
     headers: { 'accept-encoding': 'gzip' },
   })
 
   try {
-    await finished(
-      stream.Readable.fromWeb(response.body as any).pipe(writeStream),
-    )
+    if (!response.ok || !response.body) {
+      throw new Error(`Unexpected response status ${response.status}`)
+    }
+    await tar.extract({ input: response.body, cwd: OUTPUT_DIR })
   } catch (e) {
     if (e instanceof Error) {
       showDebugOutput(`Failed to download ${sourceUrl}: ${e.message}`)
