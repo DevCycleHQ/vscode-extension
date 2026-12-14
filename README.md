@@ -1,4 +1,4 @@
-![Static Badge](https://img.shields.io/badge/vscode-%5E1.64.0-green)
+![Static Badge](https://img.shields.io/badge/vscode-%5E1.101.0-green)
 
 # DevCycle Feature Flags extension for Visual Studio Code
 

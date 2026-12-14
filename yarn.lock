@@ -815,10 +815,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/vscode@npm:^1.64.0":
-  version: 1.93.0
-  resolution: "@types/vscode@npm:1.93.0"
-  checksum: 10c0/5b62f6a333e21ba1687b93270489dcaf84a7474085b1bc440431508ff3bd0aebadd238812ddaa7e66a95417bb8d01c7b7ce5b6d8968bda5ac8f2fc7919366f9f
+"@types/vscode@npm:^1.101.0":
+  version: 1.150.0
+  resolution: "@types/vscode@npm:1.150.0"
+  checksum: 10c0/06749a46da4c8c8ef7f581b70a5073e85379ef02271907b5904497465e204243d7e5e0b7eb40cacfd705b73b319d50fdde1c51dd6a45c8f200020b6132fbca4f
   languageName: node
   linkType: hard
 
@@ -2214,7 +2214,7 @@ __metadata:
     "@types/node": "npm:20.x"
     "@types/sinon": "npm:^10.0.15"
     "@types/tar": "npm:^6.1.7"
-    "@types/vscode": "npm:^1.64.0"
+    "@types/vscode": "npm:^1.101.0"
     "@types/vscode-webview": "npm:^1.57.3"
     "@typescript-eslint/eslint-plugin": "npm:^8.6.0"
     "@typescript-eslint/parser": "npm:^8.6.0"

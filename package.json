@@ -6,8 +6,8 @@
   "publisher": "DevCycle",
   "icon": "media/togglebot.png",
   "engines": {
-    "vscode": "^1.64.0",
-    "node": ">=18.0.0"
+    "vscode": "^1.101.0",
+    "node": ">=22.0.0"
   },
   "repository": {
     "type": "git",
@@ -281,7 +281,7 @@
     "@types/node": "20.x",
     "@types/sinon": "^10.0.15",
     "@types/tar": "^6.1.7",
-    "@types/vscode": "^1.64.0",
+    "@types/vscode": "^1.101.0",
     "@typescript-eslint/eslint-plugin": "^8.6.0",
     "@typescript-eslint/parser": "^8.6.0",
     "@vscode/test-electron": "^2.3.6",
