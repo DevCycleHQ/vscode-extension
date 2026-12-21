@@ -6,8 +6,8 @@
   "publisher": "DevCycle",
   "icon": "media/togglebot.png",
   "engines": {
-    "vscode": "^1.64.0",
-    "node": ">=18.0.0"
+    "vscode": "^1.101.0",
+    "node": ">=22.0.0"
   },
   "repository": {
     "type": "git",
@@ -281,7 +281,7 @@
     "@types/node": "20.x",
     "@types/sinon": "^10.0.15",
     "@types/tar": "^6.1.7",
-    "@types/vscode": "^1.64.0",
+    "@types/vscode": "^1.101.0",
     "@typescript-eslint/eslint-plugin": "^8.6.0",
     "@typescript-eslint/parser": "^8.6.0",
     "@vscode/test-electron": "^2.3.6",
@@ -308,7 +308,7 @@
     "fuse.js": "^6.6.2",
     "js-yaml": "^4.3.2",
     "lodash.partition": "^4.6.0",
-    "tar": "^7.5.24"
+    "tar": "^8.0.2"
   },
   "resolutions": {
     "fast-uri": "^3.1.8",
@@ -329,7 +329,7 @@
     "js-yaml": "^4.3.2",
     "nanoid": "^3.3.18",
     "linkify-it": "^5.0.1",
-    "tar": "^7.5.24",
+    "tar": "^8.0.2",
     "form-data": "^4.0.6",
     "markdown-it": "^14.3.3",
     "minimatch@^9.0.4": "^11.0.10",
@@ -338,6 +338,8 @@
     "glob@^10.3.10": "^14.0.2",
     "glob@^10.3.7": "^14.0.2",
     "glob@^11.0.0": "^14.0.2",
+    "css-what": "^8.1.0",
+    "glob@7.2.0": "^14.0.6",
     "terser": "^5.51.3",
     "cross-spawn@^7.0.2": "^7.1.0",
     "cross-spawn@^7.0.3": "^7.1.0",
